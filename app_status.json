@@ -26,7 +26,7 @@
     "palabra_magica": "",
     "free_access": true,
     "use_real_user_agent": false,
-    "user_agent_index": 1,
+    "user_agent_index": 2,
     "tiempo_max_anuncio_segundos": 25,
     "anuncios_por_sesion": 2,
     "anuncios_pip": 4,

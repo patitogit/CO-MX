@@ -144,6 +144,17 @@
       "buttonText": "Instalar Actualización"
     },
     {
+      "id": "Epic_tv",
+      "name": "Epic+",
+      "packageName": "com.streamapp.mirror.tele",
+      "versionLabel": "1.75",
+      "iconUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/epic+.png",
+      "apkUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/EPI.apk",
+      "description": "Actualización normal.",
+      "actionCommand": "install",
+      "buttonText": "Instalar Actualización"
+    },
+    {
       "id": "Streamflix_tv",
       "name": "Streamflix",
       "packageName": "com.streamflixreborn.streamflix",

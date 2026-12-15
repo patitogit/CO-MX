@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "base_urls": {
+    "pelisjuanita": "https://pelisjuanita.com",
+    "lamovie_api": "https://lamovie.org/wp-api/v1",
+    "cinemacity": "https://cinemacity.cc"
+  },
+  "mirrors": {
+    "api_wp": ["https://cuevana.gs", "https://www.poseidonhd2.co"],
+    "nextjs": ["https://www.cuevana8.eu"],
+    "streamwish": ["hglamioz.com", "hgplaycdn.com", "audinifer.com", "vibuxer.com", "medixiru.com", "hanerix.com", "niramirus.com", "playnixes.com"],
+    "filelions": ["callistanise.com", "filelions.to", "filelions.site"],
+    "vidhide": ["callistanise.com", "vidhidepro.com", "vidhide.com", "pahe.win"],
+    "voe": ["garylargeavailable.com", "lauradaydo.com", "crystaltreatmenteast.com"],
+    "vidara": ["vidara.to", "vidara.so", "ano.cx", "bufsao.com"],
+    "mixdrop": ["mixdrop", "mxdrop", "m1xdrop", "miiixdrop", "miixdrop", "md3"]
+  },
+  "priorities": [
+     "vimeos", "dood", "vidara", "vidhide", "earnvids", "filelions", "voe", "streamwish", "mixdrop", "filemoon", "byse"
+  ],
+  "magic_vars": {
+    "nuupload_default_magic": 798615,
+    "pelispedia_pow_difficulty_default": 3
+  }
+}

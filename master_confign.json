@@ -16,7 +16,7 @@
     "mixdrop": ["mixdrop", "mxdrop", "m1xdrop", "miiixdrop", "miixdrop", "md3"]
   },
   "priorities": [
-     "vimeos", "dood", "vidara", "vidhide", "earnvids", "filelions", "voe", "streamwish", "mixdrop", "filemoon", "byse"
+    "dood", "vimeos", "vidara", "vidhide", "earnvids", "filelions", "voe", "streamwish", "mixdrop", "filemoon", "byse"
   ],
   "magic_vars": {
     "nuupload_default_magic": 798615,

@@ -24,7 +24,7 @@
   },
   "modocine": {
     "palabra_magica": "",
-    "free_access": false,
+    "free_access": true,
     "use_real_user_agent": false,
     "user_agent_index": 2,
     "tiempo_max_anuncio_segundos": 25,

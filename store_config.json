@@ -67,6 +67,17 @@
       "buttonText": "Reinstalación Limpia"
     },
     {
+      "id": "Telelatino_gm",
+      "name": "Telelatino GM",
+      "packageName": "com.gm.telelatino",
+      "versionLabel": "5.46.8",
+      "iconUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/TLGM.png",
+      "apkUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/TLGM.apk",
+      "description": "Actualización normal.",
+      "actionCommand": "install",
+      "buttonText": "Instalar Actualización"
+    },
+    {
       "id": "Downloader_by_Aftvnews",
       "name": "Downloader SAX",
       "packageName": "com.esaba.downloader",

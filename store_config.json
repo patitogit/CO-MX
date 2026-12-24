@@ -14,7 +14,7 @@
     {
       "id": "Xuper_TV_mod",
       "name": "XuperTV Mod Probar Primero Este",
-      "packageName": "com.android.mgstv,com.android.mgstxNF,com.xtv.x1x,com.gm.xuper,com.fczx.xuper,com.xuper.wiwyxuper,com.android.mgstvNF404,com.netxxus.hydra",
+      "packageName": "com.android.mgstv,com.android.mgstxNF,com.xtv.x1x,com.gm.xuper,com.fczx.xuper,com.xuper.wiwyxuper,com.android.mgstvNF404,com.netxxus.hydra,com.xutv.x1x",
       "versionLabel": "4.99.3",
       "iconUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/XPTV.png",
       "apkUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/x1x.apk",
@@ -25,7 +25,7 @@
     {
       "id": "Xuper_TV_nf",
       "name": "XuperTV NF Probar Este Si No Funciono El Primero",
-      "packageName": "com.android.mgstv,com.android.mgstxNF,com.xtv.x1x,com.gm.xuper,com.fczx.xuper,com.xuper.wiwyxuper,com.android.mgstvNF404,com.netxxus.hydra",
+      "packageName": "com.android.mgstv,com.android.mgstxNF,com.xtv.x1x,com.gm.xuper,com.fczx.xuper,com.xuper.wiwyxuper,com.android.mgstvNF404,com.netxxus.hydra,com.xutv.x1x",
       "versionLabel": "4.99.20",
       "iconUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/XPTV.png",
       "apkUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/XPF.apk",
@@ -36,7 +36,7 @@
     {
       "id": "Xuper_TV_hy",
       "name": "XuperTV HYDRA Probar Este Si No Funciono El Segundo",
-      "packageName": "com.android.mgstv,com.android.mgstxNF,com.xtv.x1x,com.gm.xuper,com.fczx.xuper,com.xuper.wiwyxuper,com.android.mgstvNF404,com.netxxus.hydra",
+      "packageName": "com.android.mgstv,com.android.mgstxNF,com.xtv.x1x,com.gm.xuper,com.fczx.xuper,com.xuper.wiwyxuper,com.android.mgstvNF404,com.netxxus.hydra,com.xutv.x1x",
       "versionLabel": "5.2.0",
       "iconUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/XPTV.png",
       "apkUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/XPH.apk",
@@ -47,7 +47,7 @@
     {
       "id": "Xuper_TV_wi",
       "name": "XuperTV WIWY Probar Este Si No Funciono El Tercero",
-      "packageName": "com.android.mgstv,com.android.mgstxNF,com.xtv.x1x,com.gm.xuper,com.fczx.xuper,com.xuper.wiwyxuper,com.android.mgstvNF404,com.netxxus.hydra",
+      "packageName": "com.android.mgstv,com.android.mgstxNF,com.xtv.x1x,com.gm.xuper,com.fczx.xuper,com.xuper.wiwyxuper,com.android.mgstvNF404,com.netxxus.hydra,com.xutv.x1x",
       "versionLabel": "4.35.1",
       "iconUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/XPTV.png",
       "apkUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/XWI.apk",
@@ -58,7 +58,7 @@
     {
       "id": "Xuper_TV_fo",
       "name": "XuperTV FOCUZ Probar Este Si No Funciono El Cuarto",
-      "packageName": "com.android.mgstv,com.android.mgstxNF,com.xtv.x1x,com.gm.xuper,com.fczx.xuper,com.xuper.wiwyxuper,com.android.mgstvNF404,com.netxxus.hydra",
+      "packageName": "com.android.mgstv,com.android.mgstxNF,com.xtv.x1x,com.gm.xuper,com.fczx.xuper,com.xuper.wiwyxuper,com.android.mgstvNF404,com.netxxus.hydra,com.xutv.x1x",
       "versionLabel": "5.2.0",
       "iconUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/XPTV.png",
       "apkUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/XFO.apk",
@@ -69,7 +69,7 @@
     {
       "id": "Xuper_TV_gm",
       "name": "XuperTV GM Probar Este Si No Funciono El Quinto",
-      "packageName": "com.android.mgstv,com.android.mgstxNF,com.xtv.x1x,com.gm.xuper,com.fczx.xuper,com.xuper.wiwyxuper,com.android.mgstvNF404,com.netxxus.hydra",
+      "packageName": "com.android.mgstv,com.android.mgstxNF,com.xtv.x1x,com.gm.xuper,com.fczx.xuper,com.xuper.wiwyxuper,com.android.mgstvNF404,com.netxxus.hydra,com.xutv.x1x",
       "versionLabel": "5.2.0",
       "iconUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/XPTV.png",
       "apkUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/XGM.apk",

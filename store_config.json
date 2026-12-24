@@ -6,7 +6,7 @@
       "packageName": "com.saxhub.sax",
       "versionLabel": "1.2",
       "iconUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/SAXHUB.png",
-      "apkUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/SAXHUB.apk",
+      "apkUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/SAXHUB_latest.apk",
       "description": "Nueva versión disponible, Actualiza antes de continuar.",
       "actionCommand": "install",
       "buttonText": "Actualizar Tienda"

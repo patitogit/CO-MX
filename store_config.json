@@ -105,7 +105,7 @@
       "packageName": "com.cinehax",
       "versionLabel": "Ultima version",
       "iconUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/CLogosax.png",
-      "apkUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/cinehaxlive_latest.apk",
+      "apkUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/Cinehax_latest.apk",
       "description": "Actualización normal.",
       "actionCommand": "install",
       "buttonText": "Instalar Actualización"

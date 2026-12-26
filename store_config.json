@@ -102,6 +102,17 @@
     {
       "id": "Cinehax_sax",
       "name": "Cinehax SAX",
+      "packageName": "com.cinehax.live",
+      "versionLabel": "Ultima version",
+      "iconUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/CLogosax.png",
+      "apkUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/cinehaxlive_latest.apk",
+      "description": "Actualización normal.",
+      "actionCommand": "install",
+      "buttonText": "Instalar Actualización"
+    },
+    {
+      "id": "CinehaxLive_sax",
+      "name": "Cinehax Live SAX",
       "packageName": "com.cinehax",
       "versionLabel": "Ultima version",
       "iconUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/CLogosax.png",

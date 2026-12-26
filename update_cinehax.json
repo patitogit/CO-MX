@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.5",
+  "versionCode": 6,
+  "versionName": "1.6",
   "apkUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/cinehaxlive_latest.apk",
   "notes": "Mejoras de rendimiento en TV Box y correcciones generales.",
   "mandatory": true

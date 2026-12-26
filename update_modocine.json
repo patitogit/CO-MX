@@ -1,0 +1,7 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/modocinelive_latest.apk",
+  "notes": "Mejoras de rendimiento en TV Box, zapping con CH+/CH- y correcciones generales.",
+  "mandatory": true
+}

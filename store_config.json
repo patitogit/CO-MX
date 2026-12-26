@@ -101,8 +101,8 @@
     },
     {
       "id": "Cinehax_sax",
-      "name": "Cinehax SAX",
-      "packageName": "com.cinehax.live",
+      "name": "Cinehax SAX - Peliculas/Series/Deportes",
+      "packageName": "com.cinehax",
       "versionLabel": "Ultima version",
       "iconUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/CLogosax.png",
       "apkUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/cinehaxlive_latest.apk",
@@ -113,7 +113,7 @@
     {
       "id": "CinehaxLive_sax",
       "name": "Cinehax Live SAX - Canales De TV En Vivo",
-      "packageName": "com.cinehax",
+      "packageName": "com.cinehax.live",
       "versionLabel": "Ultima version",
       "iconUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/CLogosax.png",
       "apkUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/cinehaxlive_latest.apk",

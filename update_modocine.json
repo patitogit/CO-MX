@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.7",
+  "versionCode": 8,
+  "versionName": "1.8",
   "apkUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/modocinelive_latest.apk",
   "notes": "Mejoras de rendimiento en TV Box y correcciones generales.",
   "mandatory": true

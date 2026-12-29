@@ -122,6 +122,17 @@
       "buttonText": "Instalar Actualización"
     },
     {
+      "id": "Musichax_sax",
+      "name": "MusicHax SAX - Musica Y Podcasts",
+      "packageName": "com.musichax.app",
+      "versionLabel": "Ultima version",
+      "iconUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/musichax.png",
+      "apkUrl": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/musichax_latest.apk",
+      "description": "Actualización normal.",
+      "actionCommand": "install",
+      "buttonText": "Instalar Actualización"
+    },
+    {
       "id": "Crexify_tv",
       "name": "Crexify TV",
       "packageName": "com.crexify.tv",

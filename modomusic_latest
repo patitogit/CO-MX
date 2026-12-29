@@ -1,0 +1,12 @@
+{
+  "tag_name": "v14.2.0",
+  "name": "ModoMusic 14.2.0",
+  "body": "Mejoras y correcciones",
+  "html_url": "https://github.com/patitogit/CO-MX",
+  "assets": [
+    {
+      "name": "ModoMusic.apk",
+      "browser_download_url": "https://github.com/patitogit/CO-MX/raw/refs/heads/main/modomusic_latest.apk"
+    }
+  ]
+}

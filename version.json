@@ -2,14 +2,14 @@
   "version": 203,
   "sources": {
     "cuevana": {
-      "version": 187,
+      "version": 236,
       "files": [
         "cuevana_peliculas.db",
         "cuevana_series.db"
       ]
     },
     "pelisjuanita": {
-      "version": 235,
+      "version": 236,
       "files": [
         "pelisjuanita_peliculas.db",
         "pelisjuanita_series.db"
